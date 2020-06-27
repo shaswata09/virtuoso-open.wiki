@@ -2,9 +2,9 @@
 Project development structure and its flow is described here.
 
 # Branches
-* master -> Initial Branch
-* development -> Master development branch.
-* dev_<story number> -> feature branch against each story.
+* _**master**_ -> Initial Branch
+* _**development**_ -> Master development branch.
+* _**dev_<story number>**_ -> feature branch against each story.
 
 # Project Boards
 There are three boards so far: 
