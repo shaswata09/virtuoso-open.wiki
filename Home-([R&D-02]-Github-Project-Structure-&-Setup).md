@@ -11,14 +11,14 @@ There are three boards so far:
 
 * `**R&D:**` 
   * In this board stories only related to enhancement scopes are declared. 
-  * Each story is likely to have a corresponding wiki Page related to its story name(Similar like this one). 
+  * Each story is likely to have a corresponding wiki Page related to its story name(Similar like this one _only except Home_). 
   * **No coding relaed tasks will be a part of this board.**
 
 * `**UX & Process Design:**` 
   * Only UX design and Business Process Flow related stories are designed here.
   * Each UX story should contain a corresponding Wiki page or association with one, following naming convension and relative screenshots or 
    .pdf file must be attched in the wiki.
-  * **No coding relaed tasks will be a part of this board.**
+  * **No coding related tasks will be a part of this board.**
 
 * `**Development:**` 
   * Only coding changes related stories will be a part of this project board.
