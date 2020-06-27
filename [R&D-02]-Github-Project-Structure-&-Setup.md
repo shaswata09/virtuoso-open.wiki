@@ -2,25 +2,25 @@
 Project development structure and its flow is described here.
 
 # Branches
-* _**master**_ -> Initial Branch
-* _**development**_ -> Master development branch.
-* _**dev_<story number>**_ -> feature branch against each story.
+* `_**master**_` -> Initial Branch
+* `_**development**_` -> Master development branch.
+* `**dev_storyNumber**` -> feature branch against each story.
 
 # Project Boards
 There are three boards so far: 
 
-* **R&D:** 
+* `**R&D:**` 
   * In this board stories only related to enhancement scopes are declared. 
   * Each story is likely to have a corresponding wiki Page related to its story name(Similar like this one). 
   * **No coding relaed tasks will be a part of this board.**
 
-* **UX & Process Design:** 
+* `**UX & Process Design:**` 
   * Only UX design and Business Process Flow related stories are designed here.
   * Each UX story should contain a corresponding Wiki page or association with one, following naming convension and relative screenshots or 
    .pdf file must be attched in the wiki.
   * **No coding relaed tasks will be a part of this board.**
 
-* **Development:** 
+* `**Development:**` 
   * Only coding changes related stories will be a part of this project board.
   * Each story has to be attached with its feature branch and naming convenstion should be followed(dev_<story_number>). 
   * UI stories should be attached with its corresponding UX story in the UX wiki page.
