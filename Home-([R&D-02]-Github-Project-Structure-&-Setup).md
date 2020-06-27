@@ -11,7 +11,7 @@ There are three boards so far:
 
 * `**R&D:**` 
   * In this board stories only related to enhancement scopes are declared. 
-  * Each story is likely to have a corresponding wiki Page related to its story name(Similar like this one _only except Home_). 
+  * Each story is likely to have a corresponding wiki Page related to its story name(Similar like this one [_only except Home_]). 
   * **No coding relaed tasks will be a part of this board.**
 
 * `**UX & Process Design:**` 
