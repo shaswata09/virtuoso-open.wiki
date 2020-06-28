@@ -9,5 +9,8 @@ This is Design approach for the Profile Page.
 4. Ratings & Reviews.
 5. About the artist.
 
+## Issue Link for this UX Development:
+* LINK: [[UX-01] Profile Page UX Design](https://github.com/shaswata09/virtuoso/issues/5)
+
 # Ownership Access :
 Only the account holder will have access to edit its own profile details. All the other profiles will have "View Only" access.
