@@ -2,9 +2,11 @@
 Project development structure and its flow is described here.
 
 # Branches
-* `master` -> Initial Branch
-* `development` -> Master development branch.
-* `dev_storyNumber` -> feature branch against each story.
+* ### `master` -> Initial Branch
+* ### `development` -> Master development branch.
+* ### `dev_UI` -> UI Master branch for UI development
+* ### `dev_API` -> API/Services Master Branch for Services Development
+* ### `dev_UI/API_storyNumber` -> feature branch against each story.
 
 # Project Boards
 There are three boards so far: 
