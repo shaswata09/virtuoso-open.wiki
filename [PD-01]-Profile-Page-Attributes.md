@@ -1,7 +1,7 @@
 # Overview
 This is Design approach for the Profile Page.
 
-# Acceptance Criteria :
+# Attributes :
 1. Profile Picture
 2. Name
 3. Gender
