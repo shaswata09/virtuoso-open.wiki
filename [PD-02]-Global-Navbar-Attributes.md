@@ -6,3 +6,7 @@
 3. Profile Icon (Resolution and heigh & width)
 4. Notifications (Corresponding icons)
 5. On click profile icon features
+
+## Issue & wiki Link for this UX Development:
+* `ISSUE:` [[UX-02] UX Design for Navbar](https://github.com/shaswata09/virtuoso/issues/6)
+* `WIKI :` **Link will be added Here**
