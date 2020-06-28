@@ -2,7 +2,7 @@
 
 ## All Development related wikis can be found here.
 
-* `This is **Home** wiki to get started with discovering and learning about our project wikis.`
+* `This is `**Home**` wiki to get started with discovering and learning about our project wikis.`
 * `All Wiki pages name must follow the naming convension.`
 * `All wiki must have its corresponding issue.`
 * `Use proper links and declare all prospect in wiki to make it more useful.`
