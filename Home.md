@@ -8,6 +8,6 @@
 * `Use proper links and declare all prospects in wiki to make it more useful.`
 
 ## Reffer following wiki link for project structure.
-* `LINK: ` [[R&D 02] Github Project Structure & Setup](https://github.com/shaswata09/virtuoso-open/wiki/%28%5BR%26D-02%5D-Github-Project-Structure-%26-Setup%29/_edit)
+* `LINK: ` [[R&D 02] Github Project Structure & Setup](https://github.com/shaswata09/virtuoso-open/wiki/(%5BR&D-02%5D-Github-Project-Structure-&-Setup))
 
 ## Reffer miro board for workflow and other plannings.
