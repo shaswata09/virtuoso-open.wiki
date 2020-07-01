@@ -9,4 +9,4 @@
 
 ## Issue & wiki Link for this UX Development:
 * `ISSUE:` [[UX-02] UX Design for Navbar](https://github.com/shaswata09/virtuoso/issues/6)
-* `WIKI :` **Link will be added Here**
+* `WIKI :` [[UX-02] UX Design for Navbar](https://github.com/shaswata09/virtuoso-open/wiki/%5BUX-02%5D-UX-Design-for-Navbar)
