@@ -1,13 +1,13 @@
 # Overview
-Login & Signup page functionalities and descriptions are given here.
+Log In & Sign Up page functionalities and descriptions are given here.
 
-# Functionalities of Login Page
+# Functionalities of Log In Page
 * Email ID and Password will be required for logging in.
 * Login Button
 
-# Functionalities of Signin Page
+# Functionalities of Sign Up Page
 
-## `Attribute fields of Signin page`:
+## `Attribute fields of Sign Up page`:
 * First Name (Required)
 * Middle Name (Optional)
 * Last Name (Required)
