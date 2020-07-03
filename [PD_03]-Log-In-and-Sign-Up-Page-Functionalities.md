@@ -3,7 +3,7 @@ Log In & Sign Up page functionalities and descriptions are given here.
 
 # Functionalities of Log In Page
 * Email ID and Password will be required for logging in.
-* Login Button
+* Log In Button
 
 # Functionalities of Sign Up Page
 
