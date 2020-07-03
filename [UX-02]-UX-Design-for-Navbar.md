@@ -4,8 +4,8 @@
 
 # Diamensions:
 ## `RGB color code for` 
-### `1.navbar:` #1A1A1A
-### `2.scarch bar:` #F2F2F2
+* ### `1.navbar:` #1A1A1A
+* ### `2.scarch bar:` #F2F2F2
 ###  `Font name for navbar:` _FIRA SANS MEDIUM_
 ## Font size is 12
 
