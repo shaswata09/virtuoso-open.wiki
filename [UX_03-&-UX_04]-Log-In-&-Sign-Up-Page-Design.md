@@ -13,7 +13,7 @@ _____
 ### `Mobile View:`
 ![](https://user-images.githubusercontent.com/67550038/86523804-5b274380-be37-11ea-8bf6-a136fcf7fe43.png)
 
-# `ADDITIONAL IMAGE:`
+# `Additional Image:`
 ![](https://user-images.githubusercontent.com/67550038/86865839-6e374f00-c095-11ea-9ee5-de38a7f554f0.png)
 ____
 ____
